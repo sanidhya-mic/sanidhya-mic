@@ -3,6 +3,10 @@
 
 - 🌱 I’m currently learning **AI&DS Engineering**
 
+- 👨‍💻 All of my projects are available at [https://github.com/sanidhya-mic](https://github.com/sanidhya-mic)
+
+- 📫 How to reach me **sanidhyabanodia@gmail.com**
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
