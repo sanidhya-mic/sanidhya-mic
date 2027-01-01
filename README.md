@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sanidhya N. Banodia</h1>
 <h3 align="center">Passionate AI & Data Science Engineer | Building intelligent solutions, exploring emerging technologies, and turning innovative ideas into reality.</h3>
 
-- 🌱 I’m currently learning **AI&DS Engineering**
+- 🌱 I’m currently learning **Artificial intelligence & Data Science Engineering**
 
 - 👨‍💻 All of my projects are available at [https://github.com/sanidhya-mic](https://github.com/sanidhya-mic)
 
